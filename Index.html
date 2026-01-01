@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja de Usados</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+    header { background: #1f2937; color: #fff; padding: 20px; text-align: center; }
+    nav { background: #374151; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    .container { padding: 20px; }
+    h2 { border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
+    .card { background: #fff; padding: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .image { background: #e5e7eb; height: 150px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #6b7280; font-size: 14px; }
+    footer { background: #1f2937; color: #fff; text-align: center; padding: 15px; margin-top: 20px; }
+    button { background: #2563eb; color: #fff; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body><header>
+  <h1>Loja de Usados</h1>
+  <p>Móveis • Eletrodomésticos • Bicicletas • Peças e Acessórios</p>
+</header><nav>
+  <a href="#moveis">Móveis</a>
+  <a href="#eletro">Eletrodomésticos</a>
+  <a href="#bikes">Bicicletas</a>
+  <a href="#pecas">Peças & Acessórios</a>
+  <a href="#anunciar">Anunciar Produto</a>
+</nav><div class="container">  <section id="moveis">
+    <h2>Móveis</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="image">Imagem do móvel</div>
+        <h3>Sofá Usado</h3>
+        <p>Bom estado</p>
+        <button>Entrar em contato</button>
+      </div>
+    </div>
+  </section>  <section id="eletro">
+    <h2>Eletrodomésticos</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="image">Imagem do eletro</div>
+        <h3>Geladeira</h3>
+        <p>Funcionando perfeitamente</p>
+        <button>Entrar em contato</button>
+      </div>
+    </div>
+  </section>  <section id="bikes">
+    <h2>Bicicletas</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="image">Imagem da bicicleta</div>
+        <h3>Bicicleta Aro 29</h3>
+        <p>Revisada</p>
+        <button>Entrar em contato</button>
+      </div>
+    </div>
+  </section>  <section id="pecas">
+    <h2>Peças e Acessórios</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="image">Imagem da peça</div>
+        <h3>Peça / Acessório</h3>
+        <p>Usado / Seminovo</p>
+        <button>Entrar em contato</button>
+      </div>
+    </div>
+  </section>  <section id="anunciar">
+    <h2>Anunciar no Site</h2>
+    <p>Anuncie seus produtos usados aqui. Cobramos <strong>5% de comissão</strong> somente após a venda.</p><div class="card">
+  <form>
+    <label>Nome do anunciante:</label><br />
+    <input type="text" placeholder="Seu nome" style="width:100%; padding:8px; margin:5px 0;" />
+
+    <label>Produto:</label><br />
+    <input type="text" placeholder="Ex: Geladeira, Bicicleta..." style="width:100%; padding:8px; margin:5px 0;" />
+
+    <label>Categoria:</label><br />
+    <select style="width:100%; padding:8px; margin:5px 0;">
+      <option>Móveis</option>
+      <option>Eletrodomésticos</option>
+      <option>Bicicletas</option>
+      <option>Peças e Acessórios</option>
+    </select>
+
+    <label>Preço de venda (R$):</label><br />
+    <input type="number" placeholder="Ex: 500" style="width:100%; padding:8px; margin:5px 0;" />
+
+    <p><strong>Comissão do site (5%):</strong> calculada após a venda.</p>
+
+    <button type="button">Enviar anúncio</button>
+  </form>
+</div>
+
+  </section></div><footer>
+  <p>© 2025 Loja de Usados - Contato: WhatsApp (xx) xxxxx-xxxx</p>
+</footer></body>
+</html>
